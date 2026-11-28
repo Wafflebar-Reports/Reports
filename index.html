@@ -1,24 +1,53 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Waffle Bar &amp; Bek-d Reports</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Waffle Bar & Bek-d Reports</title>
 <style>
+:root{--ink:#16202b;--mut:#64748b;--bg:#eef1f5;--pan:#fff;--line:#e5e9ef;--navy:#12355b;--navy2:#1d4d80;--teal:#0f9d8a;--shadow:0 1px 2px rgba(16,24,40,.06),0 6px 16px rgba(16,24,40,.08);--shadow2:0 2px 4px rgba(16,24,40,.08),0 14px 26px rgba(16,24,40,.16)}
+@media(prefers-color-scheme:dark){:root{--ink:#e8edf3;--mut:#93a1b3;--bg:#12171d;--pan:#1b222b;--line:#2b3541;--navy:#2c5d93;--navy2:#3a74b3;--shadow:0 1px 2px rgba(0,0,0,.4),0 6px 16px rgba(0,0,0,.35);--shadow2:0 2px 4px rgba(0,0,0,.5),0 14px 26px rgba(0,0,0,.5)}}
 *{box-sizing:border-box}
-body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:#f0f3f8;color:#13365d}
-header{background:#13365d;color:#fff;padding:22px 15px 20px}
-header h1{margin:0;font-size:30px;font-weight:700}
-header p{margin:6px 0 0;font-size:17px;color:#cfd9e6}
-.grid{max-width:1200px;margin:26px auto;padding:0 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
-a.card{display:block;background:#fff;border:1px solid #dde3ec;border-radius:14px;padding:22px;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(19,54,93,.06);transition:transform .12s,box-shadow .12s}
-a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(19,54,93,.15)}
-a.card h2{margin:0 0 8px;font-size:21px;color:#13365d}
-a.card span{font-size:16px;color:#5b6b80}
-</style></head><body>
-<header><h1>The Waffle Bar &amp; Bek-d Reports</h1><p>Tap a report to open it</p></header>
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:linear-gradient(135deg,#12355b,#1d4d80);color:#fff;padding:30px 20px 34px;text-align:center;box-shadow:0 6px 18px rgba(18,53,91,.3)}
+header h1{margin:0 0 6px;font-size:22px;font-weight:700;letter-spacing:.2px}
+header p{margin:0;font-size:13px;opacity:.8}
+.sec{max-width:780px;margin:28px auto 0;padding:0 18px;font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--mut)}
+.grid{max-width:780px;margin:10px auto 6px;padding:6px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+a.card{display:flex;align-items:center;gap:14px;padding:16px;border-radius:12px;text-decoration:none;color:var(--ink);
+ background:var(--pan);border:1px solid var(--line);border-bottom:3px solid var(--navy);box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-3px);box-shadow:var(--shadow2)}
+a.card:active{transform:none}
+.ic{flex:none;width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:13px;letter-spacing:.5px;
+ background:linear-gradient(145deg,var(--navy2),var(--navy));box-shadow:0 3px 0 rgba(0,0,0,.28)}
+a.card b{display:block;font-size:15px;margin-bottom:3px}
+a.card span{display:block;font-size:12.5px;color:var(--mut);line-height:1.35}
+.ar{margin-left:auto;flex:none;color:var(--mut);font-size:20px;font-style:normal}
+a.card:hover .ar{color:var(--navy2)}
+a.card.au{border-bottom-color:var(--teal)}
+a.card.au .ic{background:linear-gradient(145deg,#14b8a3,var(--teal))}
+a.card.au:hover .ar{color:var(--teal)}
+footer{text-align:center;padding:24px 0 34px;font-size:12px;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><h1>The Waffle Bar &amp; Bek-d Reports</h1><p>Select a report to open</p></header>
+
+<div class="sec">Daily Reports</div>
 <div class="grid">
-<a class="card" href="AllBranches_Short_Excess_Report.html"><h2>All Branches Short / Excess</h2><span>Waffle Bar + Bek-d, category wise, one print</span></a>
-<a class="card" href="TheWaffleBar_Closing_Report.html"><h2>The Waffle Bar Closing Report</h2><span>Daily closing stock, branch wise</span></a>
-<a class="card" href="Bekd_Closing_Report.html"><h2>Bek-d Closing Report</h2><span>Daily closing stock, Bek-d branches</span></a>
-<a class="card" href="Tray_Closing_Report.html"><h2>Tray Closing Report</h2><span>Tray closing</span></a>
-<a class="card" href="Monthly_Audit.html#saved"><h2>Saved Audits</h2><span>Monthly stock audits: view, print, edit</span></a>
-<a class="card" href="Monthly_Audit.html"><h2>New Stock Audit</h2><span>Physical count vs system stock, cost-wise difference</span></a>
-</div></body></html>
+<a class="card" href="AllBranches_Short_Excess_Report%20(15).html"><div class="ic">AB</div><div><b>All Branches Short / Excess</b><span>Short and excess stock across all branches</span></div><i class="ar">&rsaquo;</i></a>
+<a class="card" href="TheWaffleBar_Closing_Report%20(20).html"><div class="ic">WB</div><div><b>The Waffle Bar Closing Report</b><span>Daily closing stock and sales</span></div><i class="ar">&rsaquo;</i></a>
+<a class="card" href="Bekd_Closing_Report%20(12).html"><div class="ic">BD</div><div><b>Bek-d Closing Report</b><span>Daily closing stock for Bek-d branches</span></div><i class="ar">&rsaquo;</i></a>
+<a class="card" href="Tray_Closing_Report%20(5).html"><div class="ic">TR</div><div><b>Tray Closing Report</b><span>Tray closing stock</span></div><i class="ar">&rsaquo;</i></a>
+</div>
+
+<div class="sec">Monthly Stock Audit</div>
+<div class="grid">
+<a class="card au" href="Monthly_Audit.html#saved"><div class="ic">SA</div><div><b>Saved Audits</b><span>View, print and edit saved audits</span></div><i class="ar">&rsaquo;</i></a>
+<a class="card au" href="Monthly_Audit.html"><div class="ic">NA</div><div><b>New Stock Audit</b><span>Start a new monthly stock audit</span></div><i class="ar">&rsaquo;</i></a>
+</div>
+
+<footer>The Waffle Bar &middot; Bek-d</footer>
+</body>
+</html>
